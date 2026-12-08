@@ -1,0 +1,75 @@
+{
+  "name": "Rashank R",
+  "role": "Senior UI/UX Designer",
+  "url": "https://rashank.vercel.app/",
+  "email": "rrashank@yahoo.com",
+  "phone": {
+    "display": "(+91) 8129 434 432",
+    "countryCode": "91",
+    "number": "8129434432"
+  },
+  "whatsapp": {
+    "show": true,
+    "label": "@Rashank R"
+  },
+  "socials": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/rashank-r-0b2a4519a/",
+      "handle": "@Rashank.R"
+    },
+    {
+      "label": "Behance",
+      "url": "https://www.behance.net/rashankraj196f",
+      "handle": "@Rashank.R"
+    }
+  ],
+  "location": {
+    "city": "Thiruvananthapuram",
+    "country": "India",
+    "countryCode": "IN"
+  },
+  "availability": {
+    "show": true,
+    "text": "Available for selected opportunities"
+  },
+  "contact": {
+    "cta": "Let’s Talk",
+    "blurb": "Whether you’re building a new product, improving an existing experience, or solving a complex UX problem — I’d love to hear about it."
+  },
+  "resume": {
+    "file": "assets/Rashank_R_Resume.pdf",
+    "eyebrow": "Credentials",
+    "heading": "Want the detailed version?",
+    "button": "View Resume"
+  },
+  "portrait": {
+    "src": "assets/img/portrait-900.jpg",
+    "srcset": [
+      [
+        "assets/img/portrait-480.jpg",
+        480
+      ],
+      [
+        "assets/img/portrait-900.jpg",
+        900
+      ]
+    ],
+    "width": 900,
+    "height": 1125,
+    "alt": "Portrait of Rashank R"
+  },
+  "seo": {
+    "themeColor": "#f3f1ed",
+    "knowsAbout": [
+      "UX Research",
+      "Product Design",
+      "UI Design",
+      "Design Systems",
+      "Usability Testing",
+      "Prototyping",
+      "Interaction Design",
+      "Accessibility"
+    ]
+  }
+}
