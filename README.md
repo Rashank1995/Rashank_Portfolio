@@ -74,7 +74,7 @@ explicitly rather than showing numbers.
 | What | Where |
 | --- | --- |
 | Availability line | Search `Available for selected opportunities` — nav, contact and mobile menu on every page |
-| Resume link | Search `drive.google.com/file/d/148x5` |
+| Resume | Replace `assets/Rashank_R_Resume.pdf` (all Resume links point to it) |
 | Case-study PDF links | In each `work/*/index.html`, search `Explore the full story` |
 | Contact details | Search `rrashank@yahoo.com` / `8129434432` |
 | Canonical + OG URLs | Search `rashank1995.github.io/Rashank_Portfolio` — swap if the domain changes (also in `sitemap.xml` and `robots.txt`) |
