@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin — Portfolio</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..700&family=Instrument+Serif:ital@1&display=swap">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- Sign in -->
+<main id="login" class="login" hidden>
+  <form class="login__card" id="login-form">
+    <p class="login__mark" aria-hidden="true">R</p>
+    <h1>Portfolio admin</h1>
+    <p class="muted">Sign in to edit your site.</p>
+    <label class="field">
+      <span class="field__label">Password</span>
+      <input type="password" name="password" autocomplete="current-password" required autofocus>
+    </label>
+    <p class="form-error" id="login-error" role="alert" hidden></p>
+    <button class="btn btn--primary" type="submit">Sign in</button>
+  </form>
+</main>
+
+<!-- Not configured / server error -->
+<main id="setup" class="login" hidden>
+  <div class="login__card">
+    <h1>Admin isn’t set up yet</h1>
+    <p id="setup-msg" class="muted"></p>
+    <p class="muted">See “Admin dashboard” in the project README for the one-time setup.</p>
+  </div>
+</main>
+
+<!-- App -->
+<div id="app" class="app" hidden>
+  <header class="topbar">
+    <a class="topbar__brand" href="#/site"><span class="login__mark login__mark--sm" aria-hidden="true">R</span> Admin</a>
+    <p class="topbar__mode" id="mode"></p>
+    <div class="topbar__right">
+      <span class="status" id="status" aria-live="polite"></span>
+      <a class="btn btn--ghost" href="../" target="_blank" rel="noopener">View site ↗</a>
+      <button class="btn btn--ghost" id="toggle-preview" type="button" aria-pressed="true">Preview</button>
+      <button class="btn btn--ghost" id="discard" type="button" disabled>Discard</button>
+      <button class="btn btn--primary" id="publish" type="button" disabled>Publish</button>
+      <button class="btn btn--link" id="logout" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <nav class="sidebar" aria-label="Sections">
+    <p class="sidebar__h">Content</p>
+    <a href="#/site" data-nav="site">Site settings</a>
+    <a href="#/home" data-nav="home">Home page</a>
+    <a href="#/about" data-nav="about">About page</a>
+    <p class="sidebar__h">Case studies</p>
+    <div id="project-nav"></div>
+    <a href="#/projects" data-nav="projects" class="sidebar__add">Manage case studies</a>
+    <p class="sidebar__h">Library</p>
+    <a href="#/media" data-nav="media">Media</a>
+    <a href="#/history" data-nav="history">Publish history</a>
+    <a href="#/help" data-nav="help">Writing tips</a>
+  </nav>
+
+  <main class="editor" id="editor" tabindex="-1"></main>
+
+  <aside class="preview" id="preview-pane">
+    <div class="preview__bar">
+      <span class="meta" id="preview-label">Preview</span>
+      <div class="seg" role="group" aria-label="Preview width">
+        <button type="button" data-width="desktop" aria-pressed="true">Desktop</button>
+        <button type="button" data-width="mobile" aria-pressed="false">Mobile</button>
+      </div>
+    </div>
+    <div class="preview__frame-wrap"><iframe id="preview" title="Live preview of the page"></iframe></div>
+  </aside>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+<dialog class="dialog" id="dialog"></dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

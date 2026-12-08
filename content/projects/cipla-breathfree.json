@@ -1,0 +1,200 @@
+{
+  "seo": {
+    "title": "Cipla — Breathefree — Case study by Rashank R",
+    "description": "Cutting CipAir® breath-test abandonment from 42.6% to 8.4% with a multimodal, audio-guided exhalation flow — a case study by Rashank R."
+  },
+  "card": {
+    "title": "Cipla — Breathefree",
+    "client": "CipAir® acoustic spirometry app",
+    "description": "Turning a failed breath test into a trusted diagnostic moment.",
+    "tags": [
+      "UX Research",
+      "Healthcare",
+      "Mobile"
+    ],
+    "cover": {
+      "src": "assets/img/cipla-cover-1600.jpg",
+      "srcset": [
+        [
+          "assets/img/cipla-cover-800.jpg",
+          800
+        ],
+        [
+          "assets/img/cipla-cover-1600.jpg",
+          1600
+        ]
+      ],
+      "width": 1600,
+      "height": 1200,
+      "alt": "CipAir® breath-test mobile screens from the Cipla Breathefree redesign"
+    }
+  },
+  "kicker": "UI/UX Design · Healthcare · Mobile",
+  "titleLines": [
+    "Cipla",
+    "Breathefree"
+  ],
+  "summary": "The CipAir® app turns a smartphone into a non-invasive acoustic spirometry tool that helps screen for asthma and COPD. In real-world use, patients abandoned the breath test at an alarming 42.6% rate — and the root cause was ergonomic, not technical.",
+  "client": "Cipla — Breathefree",
+  "role": "UX Designer",
+  "platform": "Mobile app",
+  "year": "2024",
+  "pdf": "https://drive.google.com/file/d/1VGDOqeesAnasqJIEuj5uUcI19bPACt0W/view?usp=sharing",
+  "heroImage": {
+    "src": "assets/img/cipla-hero-1600.jpg",
+    "srcset": [
+      [
+        "assets/img/cipla-hero-800.jpg",
+        800
+      ],
+      [
+        "assets/img/cipla-hero-1600.jpg",
+        1600
+      ]
+    ],
+    "width": 1600,
+    "height": 1200,
+    "alt": "CipAir® breath test screens showing the redesigned audio-guided exhalation flow"
+  },
+  "statementLines": [
+    "Turning a failed breath test",
+    "into a trusted",
+    "*diagnostic moment*."
+  ],
+  "blocks": [
+    {
+      "type": "section",
+      "label": "02",
+      "heading": "The challenge",
+      "content": [
+        {
+          "type": "text",
+          "text": "The CipAir® breath analysis experience had a **42.6% test failure and abandonment rate**, because the required 15–20 cm device positioning forces severe visual strain when monitoring an on-screen spinner — causing posture breakdown and incorrect audio capture."
+        },
+        {
+          "type": "text",
+          "text": "Patients were being asked to hold the phone away from their face while simultaneously fixating on a spinner to pace their exhalation: an impossible combination of physical effort and near-field focus."
+        }
+      ],
+      "process": false
+    },
+    {
+      "type": "section",
+      "label": "03",
+      "heading": "Research & discovery",
+      "content": [
+        {
+          "type": "findings",
+          "items": [
+            {
+              "label": "Finding 01",
+              "title": "The focal trap",
+              "body": "Holding a phone 15–20 cm from the face sits inside most adults’ near-point convergence limit. Forced to track an on-screen spinner at that distance, patients strained their eyes, then compensated in one of two damaging ways: pulling the phone closer than 10 cm (clipping the microphone), or tilting it downward (changing the exhalation trajectory relative to the mic)."
+            },
+            {
+              "label": "Finding 02",
+              "title": "Sound masking & silent failure",
+              "body": "In home environments, ambient noise — fans, television — frequently corrupted the recording. Because the UI offered no feedback beyond a spinning wheel during capture, patients assumed the app had simply frozen."
+            }
+          ]
+        }
+      ],
+      "process": true
+    },
+    {
+      "type": "figure",
+      "image": {
+        "src": "assets/img/cipla-detail-1-1600.jpg",
+        "srcset": [
+          [
+            "assets/img/cipla-detail-1-800.jpg",
+            800
+          ],
+          [
+            "assets/img/cipla-detail-1-1600.jpg",
+            1600
+          ]
+        ],
+        "width": 1600,
+        "height": 1200,
+        "alt": "CipAir® interface detail showing the audio-guided capture state"
+      },
+      "ratio": "16/10",
+      "caption": "Audio-guided capture — interface detail"
+    },
+    {
+      "type": "section",
+      "label": "04 — 05",
+      "heading": "The design decision",
+      "content": [
+        {
+          "type": "text",
+          "text": "We replaced the visual-dominant interface with a **multimodal, audio-guided exhalation flow**, closing the loop with a **post-test acoustic-quality confirmation modal**."
+        },
+        {
+          "type": "text",
+          "text": "Pacing moves from the eyes to the ears, so the phone can sit where the microphone needs it rather than where the eyes can reach it. And the silent-failure problem disappears: instead of a spinner that says nothing, the patient is told whether the recording was actually usable."
+        }
+      ],
+      "process": false
+    },
+    {
+      "type": "section",
+      "label": "06",
+      "heading": "Validation",
+      "content": [
+        {
+          "type": "text",
+          "text": "Eighteen participants across two cohorts — **8 younger digital-native users aged 18–35** and **10 elderly, less tech-savvy patients aged 55–75** — completed moderated sessions on high-fidelity interactive prototypes with real-time acoustic feedback triggers."
+        },
+        {
+          "type": "text",
+          "text": "The transition from the old visual design to the new audio-and-modal design yielded significant improvements across every key usability metric."
+        },
+        {
+          "type": "button",
+          "label": "Explore the full story",
+          "url": "https://drive.google.com/file/d/1VGDOqeesAnasqJIEuj5uUcI19bPACt0W/view?usp=sharing"
+        }
+      ],
+      "process": false
+    },
+    {
+      "type": "metrics",
+      "label": "07",
+      "heading": "Impact — CipAir®",
+      "items": [
+        {
+          "value": "91.6%",
+          "label": "Task completion",
+          "from": "from 57.4%"
+        },
+        {
+          "value": "8.4%",
+          "label": "Test abandonment",
+          "from": "from 42.6%"
+        },
+        {
+          "value": "42s",
+          "label": "Average task time",
+          "from": "from 184s"
+        },
+        {
+          "value": "4.8/5",
+          "label": "User confidence score",
+          "from": "from 2.3/5"
+        },
+        {
+          "value": "88.5",
+          "label": "SUS score — best in class",
+          "from": "from 52.5 (poor)"
+        },
+        {
+          "value": "18",
+          "label": "Participants across two cohorts",
+          "from": "8 aged 18–35 · 10 aged 55–75"
+        }
+      ]
+    }
+  ]
+}

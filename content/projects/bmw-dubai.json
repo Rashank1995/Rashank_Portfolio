@@ -1,0 +1,185 @@
+{
+  "seo": {
+    "title": "BMW Dubai — Case study by Rashank R",
+    "description": "Redesigning the BMW AGMC digital leasing journey in Dubai around compliant digital-asset payments — a case study by Rashank R."
+  },
+  "card": {
+    "title": "BMW Dubai",
+    "client": "BMW AGMC — Dubai, Sharjah & Northern Emirates",
+    "description": "Bringing compliant digital-asset payments into a high-value vehicle leasing journey.",
+    "tags": [
+      "Product Design",
+      "Automotive",
+      "Web3 Payments"
+    ],
+    "cover": {
+      "src": "assets/img/bmw-cover-1600.jpg",
+      "srcset": [
+        [
+          "assets/img/bmw-cover-800.jpg",
+          800
+        ],
+        [
+          "assets/img/bmw-cover-1600.jpg",
+          1600
+        ]
+      ],
+      "width": 1600,
+      "height": 1200,
+      "alt": "BMW Dubai leasing interface — digital asset payment flow"
+    }
+  },
+  "kicker": "UX/UI Design · Automotive · Digital assets",
+  "titleLines": [
+    "BMW",
+    "Dubai"
+  ],
+  "summary": "BMW AGMC (Dubai, Sharjah & Northern Emirates) offers comprehensive vehicle leasing and financial services. As Dubai transforms into a global digital asset hub under VARA (Virtual Assets Regulatory Authority) frameworks, luxury automotive consumers increasingly demand digital asset payment capabilities for both Lease-to-Own and straight purchase models.",
+  "client": "BMW Dubai",
+  "role": "UX Designer",
+  "platform": "Responsive web",
+  "year": "2022",
+  "pdf": "https://drive.google.com/file/d/1UG7-BY2lqyfYyMXSeJ6vtqglENxpTXwU/view?usp=sharing",
+  "heroImage": {
+    "src": "assets/img/bmw-hero-1600.jpg",
+    "srcset": [
+      [
+        "assets/img/bmw-hero-800.jpg",
+        800
+      ],
+      [
+        "assets/img/bmw-hero-1600.jpg",
+        1600
+      ]
+    ],
+    "width": 1600,
+    "height": 1200,
+    "alt": "BMW Dubai leasing and finance interface showing the redesigned application journey"
+  },
+  "statementLines": [
+    "A four-and-a-half day",
+    "offline process,",
+    "rebuilt for *eight minutes*."
+  ],
+  "blocks": [
+    {
+      "type": "section",
+      "label": "02",
+      "heading": "The challenge",
+      "content": [
+        {
+          "type": "text",
+          "text": "Redesign the digital leasing journey on **bmw-dubai.com/leasing-finance/** to introduce frictionless crypto payment integration (USDT, USDC, BTC, ETH), streamline high-value KYC/AML compliance, and drastically optimise lead-to-fulfilment UX metrics."
+        },
+        {
+          "type": "text",
+          "text": "Three forces were working against the customer at once:"
+        },
+        {
+          "type": "findings",
+          "items": [
+            {
+              "label": "01",
+              "title": "Converting crypto to fiat",
+              "body": "Friction converting digital assets into local fiat (AED) in order to qualify for traditional bank auto-loans."
+            },
+            {
+              "label": "02",
+              "title": "Offline verification",
+              "body": "Lengthy in-branch verification processes stretching the journey across days rather than minutes."
+            },
+            {
+              "label": "03",
+              "title": "Credit-bureau blind spots",
+              "body": "Traditional bank financing rejections caused by a lack of local credit-bureau data — despite applicants holding substantial liquid digital assets."
+            }
+          ]
+        }
+      ],
+      "process": false
+    },
+    {
+      "type": "figure",
+      "image": {
+        "src": "assets/img/bmw-detail-1-1600.jpg",
+        "srcset": [
+          [
+            "assets/img/bmw-detail-1-800.jpg",
+            800
+          ],
+          [
+            "assets/img/bmw-detail-1-1600.jpg",
+            1600
+          ]
+        ],
+        "width": 1600,
+        "height": 1200,
+        "alt": "Detail of the BMW Dubai leasing application interface"
+      },
+      "ratio": "16/10",
+      "caption": "Lease application journey — interface detail"
+    },
+    {
+      "type": "section",
+      "label": "03",
+      "heading": "The objective",
+      "content": [
+        {
+          "type": "text",
+          "text": "Design a payment model flexible enough for how this audience actually holds value — allowing **split payments** (for example a down payment in USDT with monthly instalments by direct debit in AED), or a fully crypto-funded Lease-to-Own."
+        },
+        {
+          "type": "text",
+          "text": "Cater to diverse tax and liquidity preferences rather than forcing a single funding route, and make compliance invisible through **automated VARA-compliant exchange locking and instant KYC/AML sign-offs**."
+        }
+      ],
+      "process": true
+    },
+    {
+      "type": "figure",
+      "image": {
+        "src": "assets/img/bmw-detail-2-1600.jpg",
+        "srcset": [
+          [
+            "assets/img/bmw-detail-2-800.jpg",
+            800
+          ],
+          [
+            "assets/img/bmw-detail-2-1600.jpg",
+            1600
+          ]
+        ],
+        "width": 1600,
+        "height": 1200,
+        "alt": "Further interface detail from the BMW Dubai leasing redesign"
+      },
+      "ratio": "16/10",
+      "caption": "Payment and compliance states — interface detail"
+    },
+    {
+      "type": "metrics",
+      "label": "04",
+      "heading": "Impact — BMW Dubai",
+      "items": [
+        {
+          "value": "+34%",
+          "label": "Conversion rate — lease application form submissions"
+        },
+        {
+          "value": "8 min",
+          "label": "Time to completion",
+          "from": "Reduced from 4.5 days (offline)"
+        },
+        {
+          "value": "92%",
+          "label": "Task success rate — first-time unassisted applications"
+        },
+        {
+          "value": "88/100",
+          "label": "SUS score",
+          "from": "Target System Usability Scale"
+        }
+      ]
+    }
+  ]
+}

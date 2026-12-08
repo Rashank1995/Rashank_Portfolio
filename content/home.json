@@ -1,0 +1,397 @@
+{
+  "seo": {
+    "title": "Rashank R — Senior UI/UX Designer",
+    "description": "Rashank R is a Senior UI/UX Designer with 7+ years of experience designing thoughtful digital products, intuitive interfaces and scalable user experiences.",
+    "shareDescription": "Senior UI/UX Designer crafting thoughtful digital products, intuitive interfaces and scalable experiences."
+  },
+  "hero": {
+    "years": "7+ years",
+    "titleLines": [
+      "Designing digital",
+      "products that make",
+      "complex things",
+      "feel *simple*."
+    ],
+    "blurb": "I’m Rashank R, a Senior UI/UX Designer focused on creating intuitive, scalable and human-centered digital experiences across web, mobile and enterprise environments.",
+    "ctaPrimary": "View selected work",
+    "ctaSecondary": "Let’s work together",
+    "orbitText": "Product design · UX research · Design systems · ",
+    "caption": "Est. 2020"
+  },
+  "intro": {
+    "statement": "I turn complex product requirements into clear, useful and engaging experiences.",
+    "heading": "About — in short",
+    "columnA": "Behind every click, swipe and drop-off there is a person trying to accomplish something meaningful. I bridge business objectives and human psychology — studying behavioural patterns and mental models so the interfaces I design feel second nature to the people using them.",
+    "columnB": "As a senior designer I lead with that perspective: mentoring design teams and collaborating with product leaders to create experiences that build trust, reduce effort and deliver value.",
+    "chips": [
+      "UX Research",
+      "Product Design",
+      "UI Design",
+      "Design Systems",
+      "SaaS & Enterprise",
+      "Web & Mobile",
+      "Complex dashboards",
+      "Prototyping",
+      "Usability Testing"
+    ],
+    "linkText": "More about how I think",
+    "stats": [
+      {
+        "value": "7+",
+        "label": "Years in product design"
+      },
+      {
+        "value": "12+",
+        "label": "Clients acquired — Growth Rudder"
+      },
+      {
+        "value": "50%",
+        "label": "Front-end effort reduced via design system"
+      },
+      {
+        "value": "88.5",
+        "label": "SUS score — CipAir® redesign"
+      }
+    ]
+  },
+  "industries": {
+    "label": "Industries and domains I have designed for",
+    "items": [
+      "SaaS & CRM",
+      "Real Estate",
+      "Automotive",
+      "Healthcare & Pharma",
+      "Web3 & DeFi",
+      "FinTech",
+      "News & Media",
+      "Education",
+      "Consumer Imaging",
+      "Transportation & Logistics",
+      "Food & Beverage",
+      "Agriculture & Horticulture",
+      "Travel & Tourism",
+      "Enterprise"
+    ]
+  },
+  "work": {
+    "eyebrow": "Selected work",
+    "heading": "Selected Work",
+    "intro": "A selection of products, platforms and digital experiences I’ve helped shape.",
+    "projects": [
+      "bmw-dubai",
+      "cipla-breathfree",
+      "fujifilm-instax"
+    ],
+    "furtherLabel": "Further work — written case studies in progress",
+    "further": [
+      {
+        "title": "Growth Rudder",
+        "company": "Webdura Technologies",
+        "description": "Sales & marketing CRM launched across web and mobile.",
+        "tag": "SaaS / CRM",
+        "years": "2023 — 24"
+      },
+      {
+        "title": "Finance Academy platform",
+        "company": "Appstation",
+        "description": "Learning platform for a GCC-region client.",
+        "tag": "Education",
+        "years": "2024 — 25"
+      },
+      {
+        "title": "News agency product",
+        "company": "Appstation",
+        "description": "Digital product for a leading GCC news agency.",
+        "tag": "News & Media",
+        "years": "2024 — 25"
+      },
+      {
+        "title": "Field research & mapping app",
+        "company": "Reflections Info Systems",
+        "description": "Weather-forecasting domain, US-based client.",
+        "tag": "UX Research",
+        "years": "2024"
+      },
+      {
+        "title": "P2P digital asset trading platform",
+        "company": "Accubits Technologies",
+        "description": "Web3 / DeFi product for EMEA & MENA markets.",
+        "tag": "Web3 / DeFi",
+        "years": "2022"
+      }
+    ],
+    "furtherLink": "Walkthroughs available on request"
+  },
+  "experience": {
+    "label": "Experience",
+    "heading": "Seven roles, one throughline: making dense products usable.",
+    "items": [
+      {
+        "when": "Aug 2025 — Present",
+        "role": "Sr. UX/UI Designer",
+        "company": "Trenser Technology Solutions (P) Ltd",
+        "points": [
+          "Worked closely with the CEO, board members and delivery managers to help establish a new design team — first-hand experience in team formation and leadership-level collaboration.",
+          "Contributed to design strategy for a prospective enterprise client pitch in the imaging and photography sector (Japan), as part of a competitive vendor evaluation; the client ultimately continued with their existing partners.",
+          "Designed and implemented a new cart feature inside an existing consumer imaging application, improving the end-to-end purchase experience."
+        ],
+        "tags": [
+          "Enterprise",
+          "Consumer imaging",
+          "Team building"
+        ]
+      },
+      {
+        "when": "Sep 2024 — Jul 2025",
+        "role": "Sr. UX/UI Designer",
+        "company": "Appstation Pvt. Ltd.",
+        "points": [
+          "Led UI/UX design for two GCC-region client engagements — a Finance Academy platform and a leading news agency product — under demanding timelines.",
+          "Managed stakeholder relationships for international clients, strengthening cross-cultural collaboration and client retention."
+        ],
+        "tags": [
+          "Education",
+          "News & Media",
+          "GCC clients"
+        ]
+      },
+      {
+        "when": "Mar 2024 — Jul 2024",
+        "role": "Associate UX Designer",
+        "company": "Reflections Info Systems Pvt Ltd",
+        "points": [
+          "Short-term engagement exploring a UX research project in the weather-forecasting domain for a leading US-based client.",
+          "Improved in-app map performance and field usability — map load latency reduced from ~3.5–4.0s to ~1.2–1.8s, and door-knock drop-off from ~35% to ~18–20% (a ~40–50% reduction)."
+        ],
+        "tags": [
+          "UX Research",
+          "Field usability",
+          "Maps"
+        ]
+      },
+      {
+        "when": "Feb 2023 — Feb 2024",
+        "role": "Sr. UX/UI Designer",
+        "company": "Webdura Technologies",
+        "points": [
+          "Led design for Growth Rudder, a sales and marketing CRM launched across web and mobile, driving acquisition of 12+ clients from a standing start; promoted within six months for strong performance.",
+          "Turned around a real-estate CRM project near cancellation, rebuilding stakeholder confidence and directly leading to Webdura spinning up Growth Rudder as a dedicated product team now serving 12 clients.",
+          "Reduced front-end development effort by 50% by integrating the Ant Design System and establishing a shared design-to-dev workflow."
+        ],
+        "tags": [
+          "SaaS / CRM",
+          "Real Estate",
+          "Design Systems"
+        ]
+      },
+      {
+        "when": "May 2022 — Feb 2023",
+        "role": "UX/UI Designer",
+        "company": "Accubits Technologies Inc",
+        "points": [
+          "Partnered with project managers, business analysts and international clients on Web3 applications, DeFi platform websites and B2B/B2C digital products.",
+          "Included a peer-to-peer digital asset trading platform (EMEA/MENA) and a blockchain-based used-car buying flow for a luxury automotive client in the Middle East."
+        ],
+        "tags": [
+          "Web3 & DeFi",
+          "Automotive",
+          "B2B / B2C"
+        ]
+      },
+      {
+        "when": "Dec 2020 — May 2022",
+        "role": "UX/UI Designer",
+        "company": "Syntrio Technologies Pvt Ltd",
+        "points": [
+          "Defined user requirements and delivered design for 4+ mobile and web apps across Transportation & Logistics, Food & Beverage, Agriculture & Horticulture, and Travel & Tourism — from client workshops through to front-end handoff."
+        ],
+        "tags": [
+          "Logistics",
+          "F&B",
+          "AgriTech",
+          "Travel"
+        ]
+      },
+      {
+        "when": "Feb 2020 — Dec 2020",
+        "role": "Freelance UI/UX Designer",
+        "company": "Espy Labs Solutions",
+        "points": [
+          "Created moodboards and UI design components for a fertilizer-industry mobile app under the direction of a lead designer."
+        ],
+        "tags": [
+          "AgriTech",
+          "Mobile"
+        ]
+      }
+    ]
+  },
+  "process": {
+    "label": "How I work",
+    "heading": "A process built to prove the problem before designing the solution.",
+    "intro": "Eight phases, applied proportionally — a two-week feature gets a lighter pass than a platform rebuild, but the order never changes.",
+    "steps": [
+      {
+        "title": "Scoping & Prioritization",
+        "body": "Confirm the problem is worth solving and connects to a company or product-line priority before any design work begins. Review business signals — support-ticket volume, churn drivers, sales-loss reasons, app-store reviews and NPS. Kick off with PM, design, engineering, research and data science to align on a one-page problem brief: context, hypothesis, target users, constraints and success metrics.",
+        "tools": [
+          "Mixpanel",
+          "Google Analytics 4",
+          "Hotjar"
+        ]
+      },
+      {
+        "title": "User Research & Immersion",
+        "body": "Generative research — contextual interviews, diary studies, field visits, support-ticket and call-transcript analysis. Quantitative discovery through funnel and behavioural analytics, cohort analysis and survey instruments. Competitive and comparative audits across direct competitors and adjacent categories. Interviews with end users, IT admins and economic buyers feed journey maps and service blueprints that capture the full end-to-end experience.",
+        "tools": [
+          "UserTesting",
+          "Mixpanel",
+          "Qualtrics",
+          "Hotjar"
+        ]
+      },
+      {
+        "title": "Synthesis & Problem Framing",
+        "body": "Turn raw research into a sharp, shared problem statement and a measurable definition of success. Affinity mapping clusters findings into root causes rather than symptoms. Success metrics are defined up front so impact can later be proven, and severity is mapped against effort to prioritise. The framed problem is socialised with stakeholders before ideation — the cheapest point to catch a misaligned direction.",
+        "tools": [
+          "Google Analytics",
+          "Miro"
+        ]
+      },
+      {
+        "title": "Divergent Concepting",
+        "body": "Explore a wide solution space before narrowing, so the team doesn’t anchor on the first workable idea. Multiple concept directions run in parallel, storyboarded end to end — including edge cases such as poor GPS signal, multi-stop journeys or admin permission conflicts. Down-select to two or three directions worth prototyping, using the success metrics as the filter.",
+        "tools": [
+          "Miro",
+          "Figma",
+          "Whimsical"
+        ]
+      },
+      {
+        "title": "Interaction Design & Prototype",
+        "body": "Information architecture and task flows before visual design — critical for dense workflows with many states and permissions. Low-fidelity wireframes lock structure and hierarchy, then high-fidelity interactive prototypes simulate real behaviour with realistic data and error states. Motion and interaction studies for key transitions, design-system components and accessibility annotations.",
+        "tools": [
+          "Figma",
+          "Miro",
+          "Whimsical"
+        ]
+      },
+      {
+        "title": "Validate — Testing",
+        "body": "Pressure-test the design against real users and real constraints before committing engineering resources. Moderated usability testing measures task success, time on task and error rate; concept and preference testing compares directions. Design and engineering feasibility review confirms the solution is buildable in scope, followed by legal, privacy, security and accessibility review.",
+        "tools": [
+          "Figma",
+          "Miro",
+          "UserTesting"
+        ]
+      },
+      {
+        "title": "Build & Design QA",
+        "body": "Developer handoff with detailed specs, redlines and design-system component references, plus pairing sessions with engineers to resolve ambiguity quickly. Design QA on staging builds covers visual fidelity, interaction correctness, responsive behaviour and accessibility compliance, with localisation QA for multi-locale products and a regression check against the design system.",
+        "tools": [
+          "Figma Dev Mode",
+          "Storybook",
+          "Jira"
+        ]
+      },
+      {
+        "title": "Measure & Iterate",
+        "body": "Track the pre-defined success metrics against a baseline and run a post-launch retrospective: what worked, what surprised the team, what should change in the process itself. Unresolved problems feed back into discovery, the research repository and design system are updated with newly validated patterns, and results are shared broadly so the knowledge outlives the project.",
+        "tools": [
+          "Google Analytics",
+          "Hotjar"
+        ]
+      }
+    ]
+  },
+  "toolkit": {
+    "label": "Toolkit",
+    "groups": [
+      {
+        "name": "Design & prototyping",
+        "tools": [
+          "Figma",
+          "Figma Dev Mode",
+          "Adobe XD",
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "Whimsical",
+          "Miro",
+          "Storybook"
+        ]
+      },
+      {
+        "name": "Research & analytics",
+        "tools": [
+          "UserTesting",
+          "Qualtrics",
+          "Hotjar",
+          "Mixpanel",
+          "Google Analytics 4",
+          "Similarweb"
+        ]
+      },
+      {
+        "name": "Delivery & collaboration",
+        "tools": [
+          "Jira",
+          "Agile",
+          "Scrum",
+          "Component libraries",
+          "Working knowledge of HTML & CSS"
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "label": "Design skills",
+    "items": [
+      "UX Research",
+      "Usability Testing",
+      "User Flows",
+      "Wireframing",
+      "Prototyping",
+      "Visual Design",
+      "Design Systems",
+      "Interaction Design",
+      "Responsive & Mobile-First",
+      "UX Psychology",
+      "Competitive Analysis",
+      "Product Thinking",
+      "Journey Mapping",
+      "Service Blueprints",
+      "Accessibility · WCAG 2.1"
+    ]
+  },
+  "teams": {
+    "label": "Working across teams",
+    "heading": "Design only ships when the whole team is in the room.",
+    "items": [
+      {
+        "title": "Product managers",
+        "body": "Aligning on the opportunity in a shared problem brief — context, hypothesis, target users, constraints and the success metrics we will be judged against."
+      },
+      {
+        "title": "Engineers",
+        "body": "Feasibility review before commitment, detailed specs and redlines at handoff, pairing sessions during implementation, and design QA on staging builds."
+      },
+      {
+        "title": "Business stakeholders",
+        "body": "From delivery managers to CEO and board level — framing design decisions in business terms, and rebuilding confidence on projects that have lost it."
+      },
+      {
+        "title": "Researchers & data",
+        "body": "Pairing generative research with funnel, cohort and behavioural analytics so decisions rest on both the “why” and the “how many”."
+      },
+      {
+        "title": "Clients",
+        "body": "Direct engagement with international clients across the GCC, EMEA/MENA, Japan and the US — workshops, presentations and long-run stakeholder relationships."
+      }
+    ]
+  },
+  "contactTitle": [
+    "Have a product",
+    "that needs a better",
+    "*experience*?"
+  ]
+}

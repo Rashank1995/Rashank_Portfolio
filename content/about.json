@@ -1,0 +1,59 @@
+{
+  "seo": {
+    "title": "About — Rashank R, Senior UI/UX Designer",
+    "description": "Rashank R is a Senior UI/UX Designer bridging business objectives and human psychology — product design, UX research, usability testing and design systems across web, mobile and enterprise products.",
+    "shareDescription": "Designing with curiosity, empathy and intention."
+  },
+  "eyebrow": "About — Rashank R",
+  "titleLines": [
+    "Designing with",
+    "curiosity, empathy",
+    "and *intention*."
+  ],
+  "lead": "I’m Rashank — a designer who believes the best work lives behind every click, swipe and drop-off, where there is a human being trying to accomplish something meaningful.",
+  "paragraphs": [
+    "I bridge the gap between business objectives and human psychology. My approach starts with empathy and ends with intuition: by studying behavioural patterns and mental models, I craft digital experiences that feel second nature to the end user.",
+    "As a senior designer I lead with this perspective — mentoring design teams and collaborating with product leaders to create experiences that build trust, reduce effort and deliver value. That work has spanned SaaS and CRM platforms, healthcare and pharma, automotive, Web3 and DeFi, news and media, education, logistics, agriculture and travel — for clients across India, the GCC, EMEA/MENA, Japan and the United States.",
+    "I’m not a front-end developer, but I understand how front-end development works and have working knowledge of HTML and CSS concepts. That understanding shapes how I design within technical constraints and how closely I can collaborate with the engineers who build the work."
+  ],
+  "chips": [
+    "UX Research",
+    "Product Design",
+    "Usability Testing",
+    "Visual Design",
+    "Prototyping",
+    "Design Systems",
+    "Web · Mobile · Desktop",
+    "UX Psychology",
+    "Accessibility · WCAG 2.1"
+  ],
+  "principles": {
+    "label": "How I think",
+    "items": [
+      {
+        "title": "Understand before designing.",
+        "body": "Confirm the problem is worth solving, and that it connects to a real business priority, before a single screen exists."
+      },
+      {
+        "title": "Design for people, not just screens.",
+        "body": "Behavioural patterns and mental models come first; the interface is what falls out of understanding them."
+      },
+      {
+        "title": "Make complexity easier to understand.",
+        "body": "Dense workflows, many states, heavy permissions — the job is to make all of it feel obvious in use."
+      },
+      {
+        "title": "Collaborate early with developers.",
+        "body": "Feasibility review before commitment, pairing during build, and design QA on staging — not a handoff over a wall."
+      },
+      {
+        "title": "Design systems, not isolated screens.",
+        "body": "Shared components and a real design-to-dev workflow — on one product this cut front-end effort by half."
+      }
+    ]
+  },
+  "contactTitle": [
+    "Let’s make",
+    "something *useful*."
+  ]
+}
