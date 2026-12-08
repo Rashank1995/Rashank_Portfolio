@@ -1,0 +1,190 @@
+{
+  "seo": {
+    "title": "Fujifilm Instax — Case study by Rashank R",
+    "description": "An image-first mobile space where fans collect, style and celebrate their moments — a case study by Rashank R."
+  },
+  "card": {
+    "title": "Fujifilm Instax",
+    "client": "Fujifilm",
+    "description": "An image-first mobile space where fans collect, style and celebrate the moments they care about — built on the nostalgic, tactile feel of instant film.",
+    "tags": [
+      "UI/UX Design",
+      "Consumer",
+      "Design System"
+    ],
+    "cover": {
+      "src": "assets/img/instax-cover-1600.jpg",
+      "srcset": [
+        [
+          "assets/img/instax-cover-800.jpg",
+          800
+        ],
+        [
+          "assets/img/instax-cover-1600.jpg",
+          1600
+        ]
+      ],
+      "width": 1600,
+      "height": 1200,
+      "alt": "Fujifilm Instax fan-collection app screens with instant-photo cards"
+    }
+  },
+  "kicker": "UI/UX Design · Consumer · Mobile",
+  "titleLines": [
+    "Fujifilm",
+    "Instax"
+  ],
+  "summary": "An image-first mobile space where fans collect, style and celebrate the moments they care about — built on the nostalgic, tactile feel of instant film.",
+  "client": "Fujifilm",
+  "role": "UI/UX Designer",
+  "platform": "Mobile app",
+  "year": "2026",
+  "pdf": "https://drive.google.com/file/d/1p7PL7hx1M8-MuzzIXNt9-eVPWIXMSNea/view?usp=sharing",
+  "heroImage": {
+    "src": "assets/img/instax-hero-1600.jpg",
+    "srcset": [
+      [
+        "assets/img/instax-hero-800.jpg",
+        800
+      ],
+      [
+        "assets/img/instax-hero-1600.jpg",
+        1600
+      ]
+    ],
+    "width": 1600,
+    "height": 1200,
+    "alt": "Fujifilm Instax fan-collection app screens with instant photo cards and rounded navigation"
+  },
+  "statementLines": [
+    "Making fandom",
+    "*tangible*."
+  ],
+  "blocks": [
+    {
+      "type": "section",
+      "label": "02",
+      "heading": "The challenge",
+      "content": [
+        {
+          "type": "text",
+          "text": "Fans lacked a playful, dedicated digital space to meaningfully collect, style and celebrate their favourite moments and memories — leaving a gap for a more engaging, image-first experience."
+        }
+      ],
+      "process": false
+    },
+    {
+      "type": "section",
+      "label": "03",
+      "heading": "The objective",
+      "content": [
+        {
+          "type": "text",
+          "text": "Design a mobile experience that bridges this gap by bringing fan collections into a vibrant, image-first digital space, directly inspired by the nostalgic, tactile feel of instant film."
+        }
+      ],
+      "process": true
+    },
+    {
+      "type": "figure",
+      "image": {
+        "src": "assets/img/instax-cover-1600.jpg",
+        "srcset": [
+          [
+            "assets/img/instax-cover-800.jpg",
+            800
+          ],
+          [
+            "assets/img/instax-cover-1600.jpg",
+            1600
+          ]
+        ],
+        "width": 1600,
+        "height": 1200,
+        "alt": "Instax app screens showing collections built from instant photo cards"
+      },
+      "ratio": "16/10",
+      "caption": "Collections built from custom instant photo cards"
+    },
+    {
+      "type": "section",
+      "label": "05",
+      "heading": "Design system",
+      "content": [
+        {
+          "type": "text",
+          "text": "The delivered system makes the brand’s energy usable rather than overwhelming:"
+        },
+        {
+          "type": "findings",
+          "items": [
+            {
+              "label": "01",
+              "title": "Custom instant photo cards",
+              "body": "The core content unit — a card that borrows the proportions and physicality of instant film."
+            },
+            {
+              "label": "02",
+              "title": "Soft groupings",
+              "body": "Used to create visual calm inside a high-energy brand, so dense collections stay readable."
+            },
+            {
+              "label": "03",
+              "title": "Rounded navigation",
+              "body": "A rounded navigation system with circular active states, echoing the product’s own form language."
+            },
+            {
+              "label": "04",
+              "title": "Palette & rhythm",
+              "body": "A lively visual identity in magenta, plum and cream, built on a precise 8 px grid rhythm."
+            }
+          ]
+        }
+      ],
+      "process": false
+    },
+    {
+      "type": "figure",
+      "image": {
+        "src": "assets/img/instax-hero-1600.jpg",
+        "srcset": [
+          [
+            "assets/img/instax-hero-800.jpg",
+            800
+          ],
+          [
+            "assets/img/instax-hero-1600.jpg",
+            1600
+          ]
+        ],
+        "width": 1600,
+        "height": 1200,
+        "alt": "Final Instax interface presentation across multiple screens"
+      },
+      "ratio": "16/9",
+      "caption": "Final product — 06"
+    },
+    {
+      "type": "section",
+      "label": "07",
+      "heading": "Outcome",
+      "content": [
+        {
+          "type": "text",
+          "text": "Delivered a fully realised design system and digital platform that makes fandom tangible — a consistent, image-first product language that scales from a single card to a full collection."
+        },
+        {
+          "type": "note",
+          "label": "Note",
+          "text": "Quantitative outcomes for this project aren’t documented in the portfolio, so none are claimed here. Add measured results in this block once they’re available."
+        },
+        {
+          "type": "button",
+          "label": "Explore the full story",
+          "url": "https://drive.google.com/file/d/1p7PL7hx1M8-MuzzIXNt9-eVPWIXMSNea/view?usp=sharing"
+        }
+      ],
+      "process": false
+    }
+  ]
+}
