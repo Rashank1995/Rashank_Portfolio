@@ -1,45 +1,30 @@
 # Rashank R — Portfolio
 
-Static site: plain HTML, one stylesheet, one script, no framework. The pages are generated
-from the JSON in `content/` and the generated HTML is committed, so Vercel serves files as
-they are, with no build step. Edit content in the admin dashboard at **/admin** (see
-[Editing content](#editing-content)).
-
-To run it locally with the admin (Node 20 or newer):
+Static site. No build step, no framework, no JS libraries. Open `index.html` through any
+static server and it runs.
 
 ```bash
-npm run admin
+cd /Users/radhevr/Project/rashank-portfolio && python3 -m http.server 4321
 ```
-
-That serves the site at http://localhost:4400/ and the admin at http://localhost:4400/admin/,
-and prints a one-off password. Set `ADMIN_PASSWORD` to choose your own. Saving in local mode
-writes to this folder; commit and push to put it live.
 
 ## Structure
 
 ```
-content/site.json              Name, contact, socials, resume, portrait — used on every page
-content/home.json              Home page sections, and which case studies are published, in order
-content/about.json             About page
-content/projects/<slug>.json   One per case study (published or draft)
-index.html, about/, work/      GENERATED from content/ — don't edit by hand
-sitemap.xml                    GENERATED
-cms/                           Page templates, schema and validation, server code
-api/cms.js                     The admin's API, as a Vercel function
-admin/                         The admin dashboard
-scripts/build.mjs              Regenerates the pages (npm run build:site, npm run check)
-scripts/dev.mjs                Local server with the admin (npm run admin)
-test/                          npm test
+index.html                     Home — hero, intro, work, experience, process, toolkit, contact
+about/index.html               About — story, principles
+work/bmw-dubai/index.html      Case study 01
+work/cipla-breathfree/         Case study 02
+work/fujifilm-instax/          Case study 03
 assets/css/main.css            Design tokens + every component (one file, numbered sections)
 assets/js/main.js              All interactions (one file, numbered sections)
 assets/img/                    Images at 800w and 1600w; portrait at 480w and 900w
-favicon.svg  robots.txt
+favicon.svg  robots.txt  sitemap.xml
 ```
 
 ## Deploying
 
 Live at **https://rashank.vercel.app/** — Vercel, auto-deploying from `main` on
-`Rashank1995/Rashank_Portfolio`. Push to `main` (or publish from the admin) and it redeploys; there is no build step on Vercel.
+`Rashank1995/Rashank_Portfolio`. Push to `main` and it redeploys; there is no build step.
 
 Internal paths are **relative, not root-absolute** — `assets/…` from the home page,
 `../assets/…` from `/about/`, `../../assets/…` from a case study. Vercel serves from a
@@ -47,9 +32,8 @@ domain root, so absolute paths would also work there, but relative keeps the sit
 it runs unchanged from a subdirectory (a GitHub Pages project site, a staging folder) with
 no rework. If you add or move a page, keep its paths relative to its own depth.
 
-Moving to a custom domain later: change *Live site address* in the admin's Site settings
-(every canonical, Open Graph URL and the sitemap follow it), then update the `Sitemap:` line
-in `robots.txt`.
+Moving to a custom domain later means changing only the canonical/OG URLs — search
+`rashank.vercel.app`, 26 references across the pages plus `sitemap.xml` and `robots.txt`.
 
 `.nojekyll` is present in case the site is ever served from GitHub Pages instead.
 
@@ -85,75 +69,22 @@ explicitly rather than showing numbers.
    with tools per phase. The eight real ones are used — they're stronger and they're yours.
    They live in `index.html` under `<!-- ===== How I work ===== -->`.
 
-## Editing content
-
-Everything on the pages (text, images, case studies, contact details, the resume, the
-availability line, SEO titles and descriptions) is edited in the admin. Don't edit
-`index.html`, `about/` or `work/` by hand: the next save regenerates them from `content/`.
-If you do edit `content/*.json` directly, run `npm run build:site` afterwards;
-`npm run check` (and `npm test`) fail when the pages are out of date.
-
-What the admin does:
-
-- **Pages.** Forms for site settings, home and about, with a live preview beside them
-  (desktop or phone width) that uses the same templates as the real site.
-- **Case studies.** Create, duplicate, reorder, unpublish and delete. A case study is
-  published when it's listed under Home page › Selected work. The rest are drafts and get
-  no page. Numbering, next-project links, card layout and the sitemap update themselves.
-- **Media.** Upload images (resized in the browser to 800 and 1600 px wide JPEGs) and PDFs
-  (up to 3 MB). Files still used on a page can't be deleted.
-- **Safety.** Unsaved edits are kept in the browser and restored on the next visit. Every
-  save is validated first. If a page was published from somewhere else (another tab, say)
-  since you opened it, you're asked whether to publish your version or load the latest.
-- **History** (once deployed): recent publishes, each linking to its commit.
-
-Text markup inside fields: `*word*` for the serif italic, `**word**` for bold,
-`[label](https://…)` for a link. Links can't contain brackets. No raw HTML is stored;
-everything is escaped when the page is generated.
-
-Design changes are still code:
+## Things you'll want to edit
 
 | What | Where |
 | --- | --- |
+| Availability line | Search `Available for selected opportunities` — nav, contact and mobile menu on every page |
+| Resume | Replace `assets/Rashank_R_Resume.pdf` (all Resume links point to it) |
+| Case-study PDF links | In each `work/*/index.html`, search `Explore the full story` |
+| Contact details | Search `rrashank@yahoo.com` / `8129434432` |
+| Canonical + OG URLs | Search `rashank1995.github.io/Rashank_Portfolio` — swap if the domain changes (also in `sitemap.xml` and `robots.txt`) |
 | Accent colour | `--accent` in `assets/css/main.css` §1 for light, §1b for dark (plus `--accent-dark-surface`, the tint used on the inverted panels) |
 | Theme palettes | `assets/css/main.css` §1 (light) and §1b (dark) |
 | Card colour | `--card` in `assets/css/main.css` — §1 for light, §1b for dark (declared twice there, keep both in sync) |
-| Typeface | `--sans` in `assets/css/main.css` §1, plus the Google Fonts `<link>` in `cms/render/layout.js` |
+| Typeface | `--sans` in `assets/css/main.css` §1, plus the Google Fonts `<link>` in each page `<head>` |
 | Local time / timezone | `Asia/Kolkata` in `assets/js/main.js` §13 |
-| Page structure | The templates in `cms/render/`; then `npm run build:site` |
 
 Copyright year and the local clock update themselves.
-
-## Setting up the admin on Vercel
-
-The live admin publishes by committing to GitHub. Each publish is one commit on `main`,
-and Vercel redeploys in about a minute. One-time setup:
-
-1. **Create a GitHub token.** GitHub › Settings › Developer settings › Personal access
-   tokens › Fine-grained tokens › Generate new token. Repository access: *Only select
-   repositories* › `Rashank1995/Rashank_Portfolio`. Permissions › Repository › **Contents:
-   Read and write** (nothing else). Pick an expiry and put a reminder in your calendar.
-2. **Add environment variables** in Vercel › the project › Settings › Environment
-   Variables (Production):
-
-   | Name | Value |
-   | --- | --- |
-   | `ADMIN_PASSWORD` | the password you'll sign in with. Long and unique |
-   | `SESSION_SECRET` | any long random string (`openssl rand -hex 32`). Changing it signs everyone out |
-   | `GITHUB_TOKEN` | the token from step 1 |
-   | `GITHUB_REPO` | `Rashank1995/Rashank_Portfolio` |
-   | `GITHUB_BRANCH` | optional, defaults to `main` |
-
-3. **Redeploy** (Deployments › ⋯ › Redeploy) so the function picks up the variables, then
-   open https://rashank.vercel.app/admin/.
-
-Until the variables are set, /admin shows a "not set up yet" message and changes nothing.
-
-Security notes: one password, checked in constant time, with failed attempts rate-limited.
-Sessions are signed, HttpOnly, SameSite=Strict cookies scoped to `/api`, lasting 7 days.
-Every write needs the session and a custom header (CSRF). Uploads are limited to images and
-PDFs under `assets/`, checked by their bytes, not their names. The token never reaches the
-browser. If the token leaks, revoke it on GitHub and make a new one.
 
 ## Theme
 
