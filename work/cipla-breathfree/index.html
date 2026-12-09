@@ -25,12 +25,14 @@
 <script>(function(){var d=document.documentElement;d.className+=" js";try{var t=localStorage.getItem("rr:theme");if(t==="light"||t==="dark")d.setAttribute("data-theme",t);}catch(e){}})();</script>
 </head>
 <body>
+
 <div class="progress" aria-hidden="true"><div class="progress__fill"></div></div>
 <div class="cursor" aria-hidden="true">
   <div class="cursor__ring"><span class="cursor__label"></span></div>
   <div class="cursor__dot"></div>
 </div>
 <a class="skip" href="#main">Skip to content</a>
+
 <header class="nav">
   <div class="shell nav__in">
     <a class="brand" href="../../" aria-label="Rashank R — home">
@@ -58,6 +60,7 @@
     </div>
   </div>
 </header>
+
 <div class="menu" id="menu" aria-hidden="true">
   <div class="shell">
     <nav aria-label="Mobile">
@@ -76,6 +79,7 @@
     </div>
   </div>
 </div>
+
 <main id="main" class="page">
 
   <section class="cs-hero">
@@ -103,10 +107,7 @@
     <div class="media media--reveal" style="aspect-ratio:16/9">
       <img src="../../assets/img/cipla-hero-1600.jpg"
            srcset="../../assets/img/cipla-hero-800.jpg 800w, ../../assets/img/cipla-hero-1600.jpg 1600w"
-           sizes="100vw"
-           width="1600" height="1200"
-           decoding="async"
-           data-parallax="5"
+           sizes="100vw" width="1600" height="1200" decoding="async" data-parallax="5"
            alt="CipAir® breath test screens showing the redesigned audio-guided exhalation flow">
     </div>
   </figure>
@@ -128,11 +129,16 @@
           <h2 class="h2">The challenge</h2>
         </div>
         <div class="cs-body" data-reveal>
-          <p>The CipAir® breath analysis experience had a <strong>42.6% test failure and abandonment rate</strong>, because the required 15–20&nbsp;cm device positioning forces severe visual strain when monitoring an on-screen spinner — causing posture breakdown and incorrect audio capture.</p>
-          <p>Patients were being asked to hold the phone away from their face while simultaneously fixating on a spinner to pace their exhalation: an impossible combination of physical effort and near-field focus.</p>
+          
+          <p>The CipAir® breath analysis experience had a <strong>42.6% test failure and abandonment rate</strong>,
+          because the required 15–20&nbsp;cm device positioning forces severe visual strain when monitoring an on-screen
+          spinner — causing posture breakdown and incorrect audio capture.</p>
+          <p>Patients were being asked to hold the phone away from their face while simultaneously fixating on a
+          spinner to pace their exhalation: an impossible combination of physical effort and near-field focus.</p>
+
         </div>
       </div>
-
+      
     </div>
   </section>
 
@@ -144,18 +150,26 @@
           <h2 class="h2">Research &amp; discovery</h2>
         </div>
         <div class="cs-body" data-reveal>
+          
           <div class="findings">
             <div class="finding"><span class="meta finding__n num">Finding 01</span>
               <h3>The focal trap</h3>
-              <p>Holding a phone 15–20&nbsp;cm from the face sits inside most adults’ near-point convergence limit. Forced to track an on-screen spinner at that distance, patients strained their eyes, then compensated in one of two damaging ways: pulling the phone closer than 10&nbsp;cm (clipping the microphone), or tilting it downward (changing the exhalation trajectory relative to the mic).</p>
+              <p>Holding a phone 15–20&nbsp;cm from the face sits inside most adults’ near-point convergence limit.
+              Forced to track an on-screen spinner at that distance, patients strained their eyes, then compensated
+              in one of two damaging ways: pulling the phone closer than 10&nbsp;cm (clipping the microphone), or
+              tilting it downward (changing the exhalation trajectory relative to the mic).</p>
             </div>
             <div class="finding"><span class="meta finding__n num">Finding 02</span>
               <h3>Sound masking &amp; silent failure</h3>
-              <p>In home environments, ambient noise — fans, television — frequently corrupted the recording. Because the UI offered no feedback beyond a spinning wheel during capture, patients assumed the app had simply frozen.</p>
+              <p>In home environments, ambient noise — fans, television — frequently corrupted the recording.
+              Because the UI offered no feedback beyond a spinning wheel during capture, patients assumed the app
+              had simply frozen.</p>
             </div>
           </div>
+
         </div>
       </div>
+      
       <div class="note" style="margin-top:30px">
         <span class="meta">Process applied</span>
         <p>This project followed my standard eight-phase practice, sized to the engagement.
@@ -167,6 +181,7 @@
         <li>Interaction Design &amp; Prototype</li><li>Validate — Testing</li>
         <li>Build &amp; Design QA</li><li>Measure &amp; Iterate</li>
       </ul>
+
     </div>
   </section>
 
@@ -175,11 +190,8 @@
       <div class="media media--reveal" style="aspect-ratio:16/10">
         <img src="../../assets/img/cipla-detail-1-1600.jpg"
              srcset="../../assets/img/cipla-detail-1-800.jpg 800w, ../../assets/img/cipla-detail-1-1600.jpg 1600w"
-             sizes="(max-width:860px) 92vw, 90vw"
-             width="1600" height="1200"
-             loading="lazy"
-             decoding="async"
-             alt="CipAir® interface detail showing the audio-guided capture state">
+             sizes="(max-width:860px) 92vw, 90vw" width="1600" height="1200"
+             loading="lazy" decoding="async" alt="CipAir® interface detail showing the audio-guided capture state">
       </div>
       <figcaption class="meta">Audio-guided capture — interface detail</figcaption>
     </figure>
@@ -193,11 +205,16 @@
           <h2 class="h2">The design decision</h2>
         </div>
         <div class="cs-body" data-reveal>
-          <p>We replaced the visual-dominant interface with a <strong>multimodal, audio-guided exhalation flow</strong>, closing the loop with a <strong>post-test acoustic-quality confirmation modal</strong>.</p>
-          <p>Pacing moves from the eyes to the ears, so the phone can sit where the microphone needs it rather than where the eyes can reach it. And the silent-failure problem disappears: instead of a spinner that says nothing, the patient is told whether the recording was actually usable.</p>
+          
+          <p>We replaced the visual-dominant interface with a <strong>multimodal, audio-guided exhalation flow</strong>,
+          closing the loop with a <strong>post-test acoustic-quality confirmation modal</strong>.</p>
+          <p>Pacing moves from the eyes to the ears, so the phone can sit where the microphone needs it rather than
+          where the eyes can reach it. And the silent-failure problem disappears: instead of a spinner that says
+          nothing, the patient is told whether the recording was actually usable.</p>
+
         </div>
       </div>
-
+      
     </div>
   </section>
 
@@ -209,12 +226,17 @@
           <h2 class="h2">Validation</h2>
         </div>
         <div class="cs-body" data-reveal>
-          <p>Eighteen participants across two cohorts — <strong>8 younger digital-native users aged 18–35</strong> and <strong>10 elderly, less tech-savvy patients aged 55–75</strong> — completed moderated sessions on high-fidelity interactive prototypes with real-time acoustic feedback triggers.</p>
-          <p>The transition from the old visual design to the new audio-and-modal design yielded significant improvements across every key usability metric.</p>
+          
+          <p>Eighteen participants across two cohorts — <strong>8 younger digital-native users aged 18–35</strong> and
+          <strong>10 elderly, less tech-savvy patients aged 55–75</strong> — completed moderated sessions on
+          high-fidelity interactive prototypes with real-time acoustic feedback triggers.</p>
+          <p>The transition from the old visual design to the new audio-and-modal design yielded significant
+          improvements across every key usability metric.</p>
           <p><a class="btn btn--ghost" href="https://drive.google.com/file/d/1VGDOqeesAnasqJIEuj5uUcI19bPACt0W/view?usp=sharing" target="_blank" rel="noopener" data-magnetic="0.25" data-cursor="Open">Explore the full story <span class="btn__ico" aria-hidden="true">↗</span></a></p>
+
         </div>
       </div>
-
+      
     </div>
   </section>
 
@@ -232,6 +254,7 @@
         <div class="metric" data-reveal><p class="metric__n num">88.5</p><p class="metric__l">SUS score — best in class</p><p class="metric__from num">from 52.5 (poor)</p></div>
         <div class="metric" data-reveal><p class="metric__n num">18</p><p class="metric__l">Participants across two cohorts</p><p class="metric__from num">8 aged 18–35 · 10 aged 55–75</p></div>
       </div>
+      
     </div>
   </section>
 
@@ -248,6 +271,7 @@
   </a>
 
 </main>
+
 <footer class="footer">
   <div class="shell">
     <div class="footer__top">
@@ -256,31 +280,17 @@
         <p class="footer__role">Senior UI/UX Designer</p>
         <p class="footer__role" style="margin-top:14px">Thiruvananthapuram, India · <span data-clock class="clock">—</span></p>
       </div>
-      <div class="footer__col">
-        <h3>Navigate</h3>
-        <ul>
-          <li><a href="../../#work">Work</a></li>
-          <li><a href="../../about/">About</a></li>
-          <li><a href="../../#experience">Experience</a></li>
-          <li><a href="../../#contact">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h3>Elsewhere</h3>
-        <ul>
-          <li><a href="../../assets/Rashank_R_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a></li>
-          <li><a href="https://www.linkedin.com/in/rashank-r-0b2a4519a/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-          <li><a href="https://www.behance.net/rashankraj196f" target="_blank" rel="noopener">Behance ↗</a></li>
-          <li><a href="mailto:rrashank@yahoo.com">Email ↗</a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h3>Say hello</h3>
-        <ul>
-          <li><a href="mailto:rrashank@yahoo.com">rrashank@yahoo.com</a></li>
-          <li><a href="tel:+918129434432">(+91) 8129 434 432</a></li>
-        </ul>
-      </div>
+      <div class="footer__col"><h3>Navigate</h3><ul>
+        <li><a href="../../#work">Work</a></li><li><a href="../../about/">About</a></li>
+        <li><a href="../../#experience">Experience</a></li><li><a href="../../#contact">Contact</a></li></ul></div>
+      <div class="footer__col"><h3>Elsewhere</h3><ul>
+        <li><a href="../../assets/Rashank_R_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a></li>
+        <li><a href="https://www.linkedin.com/in/rashank-r-0b2a4519a/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://www.behance.net/rashankraj196f" target="_blank" rel="noopener">Behance ↗</a></li>
+        <li><a href="mailto:rrashank@yahoo.com">Email ↗</a></li></ul></div>
+      <div class="footer__col"><h3>Say hello</h3><ul>
+        <li><a href="mailto:rrashank@yahoo.com">rrashank@yahoo.com</a></li>
+        <li><a href="tel:+918129434432">(+91) 8129 434 432</a></li></ul></div>
     </div>
     <div class="footer__bottom">
       <p class="meta">© <span data-year>2026</span> Rashank R — All rights reserved</p>
